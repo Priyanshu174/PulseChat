@@ -33,6 +33,7 @@ const Home = () => {
             <div className="p-2">
                 <p className="text-center text-sm lg:text-base text-muted-foreground text">
                     © 2026 PulseChat. All rights reserved.
+                </p>
             </div>
         </div>
     )
